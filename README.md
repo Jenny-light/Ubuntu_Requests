@@ -22,7 +22,7 @@ It follows **Ubuntu principles** — **Community**, **Respect**, **Sharing**, an
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/fetched-images-downloader.git
+git clone https://github.com/Jenny-light/Ubuntu_Requests.git
 cd fetched-images-downloader
 ```
 
@@ -34,17 +34,20 @@ pip install requests
 ### 3. Usage 
 Run the script and provide image URLs when prompted: 
 ```bash
-python image_fetcher.py
+python week6assignment.py
 ```
 You can provide multiple URLs separated by commas:
 ```bash
-Enter image URLs (separated by commas): https://example.com/image1.jpg, https://example.com/image2.png
+Enter image URLs (separated by commas): https://via.placeholder.com/150, https://upload.wikimedia.org/wikipedia/commons/3/3f/JPEG_example_flower.jpg
+
 ```
 
 ## 📂 File Structure
 image-fetcher/
 ├── week6assignment.py  # Main script
+
 ├── Fetched_Images/   # Downloaded images (created automatically)
+
 ├── README.md         # This file
 
 
