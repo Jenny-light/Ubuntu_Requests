@@ -1,6 +1,6 @@
 # 🖼️ Image Fetcher_
 
-A Python script that downloads images from URLs with safety checks, duplicate prevention, and organized storage the web into an organized folder.  
+A Python script that downloads images from URLs with safety checks, duplicate prevention, and organized storage.  
 It follows **Ubuntu principles**: **Community**, **Respect**, **Sharing**, and **Practicality** by handling errors gracefully, organizing downloads, and providing a practical way to fetch and share images.  
 
 ---
