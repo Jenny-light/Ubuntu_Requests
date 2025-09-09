@@ -44,6 +44,7 @@ Enter image URLs (separated by commas): https://via.placeholder.com/150, https:/
 
 ## 📂 File Structure
 image-fetcher/
+
 ├── week6assignment.py  # Main script
 
 ├── Fetched_Images/   # Downloaded images (created automatically)
